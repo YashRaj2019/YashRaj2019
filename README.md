@@ -5,7 +5,7 @@
 <img width="100%" src="./assets/hero.svg?v=yash6" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
 
 <table width="100%"><tr>
-<td width="25%"><a href="https://github.com/YashRaj2019"><img width="100%" src="./assets/btn-youtube.svg?v=yash5" alt="GitHub - YashRaj2019"/></a></td>
+<td width="25%"><a href="https://github.com/YashRaj2019"><img width="100%" src="./assets/btn-youtube.svg?v=yash6" alt="GitHub - YashRaj2019"/></a></td>
 <td width="25%"><a href="https://yashraj.cv/"><img width="100%" src="./assets/btn-website.svg?v=yash5" alt="Portfolio - yashraj.cv"/></a></td>
 <td width="25%"><a href="https://www.linkedin.com/in/yashraj99/"><img width="100%" src="./assets/btn-linkedin.svg?v=yash5" alt="LinkedIn - Yash Raj"/></a></td>
 <td width="25%"><a href="mailto:yashraj2659@gmail.com"><img width="100%" src="./assets/btn-email.svg?v=yash5" alt="Email - Yash Raj"/></a></td>
