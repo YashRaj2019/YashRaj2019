@@ -4,14 +4,14 @@
 
 <img width="100%" src="./assets/hero.svg?v=yash2" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/YashRaj2019"><img width="24%" src="./assets/btn-youtube.svg?v=yash2" alt="GitHub - YashRaj2019"/></a>
-<a href="https://yashraj.cv/"><img width="24%" src="./assets/btn-website.svg?v=yash2" alt="Portfolio - yashraj.cv"/></a>
-<a href="https://www.linkedin.com/in/yashraj99/"><img width="24%" src="./assets/btn-linkedin.svg?v=yash2" alt="LinkedIn - Yash Raj"/></a>
-<a href="mailto:yashraj2659@gmail.com"><img width="24%" src="./assets/btn-email.svg?v=yash2" alt="Email - Yash Raj"/></a>
+<a href="https://github.com/YashRaj2019"><img width="24.5%" src="./assets/btn-youtube.svg?v=yash2" alt="GitHub - YashRaj2019"/></a>
+<a href="https://yashraj.cv/"><img width="24.5%" src="./assets/btn-website.svg?v=yash2" alt="Portfolio - yashraj.cv"/></a>
+<a href="https://www.linkedin.com/in/yashraj99/"><img width="24.5%" src="./assets/btn-linkedin.svg?v=yash2" alt="LinkedIn - Yash Raj"/></a>
+<a href="mailto:yashraj2659@gmail.com"><img width="24.5%" src="./assets/btn-email.svg?v=yash2" alt="Email - Yash Raj"/></a>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/YashRaj2019?tab=followers"><img src="https://img.shields.io/github/followers/YashRaj2019?style=for-the-badge&logo=github&logoColor=white&color=8b3dff&labelColor=0a0614&label=FOLLOWERS" alt="GitHub followers"/></a>
 <img src="https://komarev.com/ghpvc/?username=YashRaj2019&style=for-the-badge&color=ff3df2&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -26,19 +26,19 @@
 
 <img width="100%" src="./assets/terminal.svg?v=yash2" alt="Animated terminal session - Yash Raj"/>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/header-02.svg?v=yash2" alt="02 - By the numbers"/>
 
 <img width="100%" src="./assets/stats.svg?v=yash2" alt="700 plus DSA problems, featured builds, CGPA 7.74, and LeetCode rating 1508"/>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/header-03.svg?v=yash2" alt="03 - Arsenal"/>
 
 <img width="100%" src="./assets/arsenal.svg?v=yash2" alt="Full stack development, backend and data, AI and machine learning, problem solving, and systems thinking"/>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/header-04.svg?v=yash2" alt="04 - Tech stack"/>
 
@@ -49,7 +49,7 @@
 <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,redux,tailwind,nodejs,express,spring,fastapi,postgres,mongodb,mysql,redis,docker,kubernetes,aws,linux,githubactions&perline=10" alt="Frontend, backend, data, cloud and DevOps stack"/>
 </div>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/header-05.svg?v=yash2" alt="05 - Live grid"/>
 

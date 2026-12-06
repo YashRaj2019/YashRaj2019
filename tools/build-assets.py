@@ -142,7 +142,7 @@ def card(x, y, w, h, rx=22, delay=0.0, dur=8, fill='url(#card)'):
             f'stroke-dasharray="70 930" style="animation:run {dur}s linear -{delay:.2f}s infinite"/>')
 
 
-def hexmark(cx, cy, r, label='FA'):
+def hexmark(cx, cy, r, label='YR'):
     pts = ' '.join(f'{cx + r * math.cos(math.radians(-90 + 60 * k)):.1f},{cy + r * math.sin(math.radians(-90 + 60 * k)):.1f}'
                    for k in range(6))
     size = r * .6
@@ -262,8 +262,8 @@ def hero():
 
     corners = ''.join(f'<path d="{d}" stroke="{C}" stroke-width="1.5" opacity=".6"/>' for d in
                       ['M24 60V24H60', f'M{W - 60} 24H{W - 24}V60', f'M24 {H - 60}V{H - 24}H60', f'M{W - 60} {H - 24}H{W - 24}V{H - 60}'])
-    pill = 'FULL STACK · DATA · AI/ML'
-    pw = measure('FULL STACK · DATA · AI/ML', 'm7', 12.5, 4) + 52
+    pill = 'FULL STACK · DATA SCIENCE · AI/ML'
+    pw = measure('FULL STACK · DATA SCIENCE · AI/ML', 'm7', 12.5, 4) + 52
     live = 'BUILDING IN PUBLIC'
     lw = measure(live, 'm4', 12, 3)
 
@@ -343,7 +343,7 @@ def header(num, title, sub, idx):
 ROLES = [
     ('crown', G, 'Full Stack Developer', 'REACT · NODE · SPRING BOOT'),
     ('cap', V, 'B.Tech CSE Student', 'LPU · CGPA 7.74'),
-    ('play', C, 'AI Application Builder', 'ML · LLMS · DATA SYSTEMS'),
+    ('play', C, 'AI Application Builder', 'ML · LLMS · DATA SCIENCE'),
     ('flame', A, '700+ DSA Problems', 'LEETCODE · GFG · CODOLIO'),
 ]
 
@@ -387,7 +387,7 @@ def identity():
 # ── 4. STATS ──────────────────────────────────────────────────────────────────
 STATS = [
     ('flame', '700+', 'DSA Problems', 'LEETCODE · GFG · CODOLIO', A),
-    ('play', '6+', 'Featured Builds', 'FULL STACK · AI · DATA', C),
+    ('play', '6+', 'Featured Builds', 'FULL STACK · AI · DATA SCIENCE', C),
     ('layers', '7.74', 'CGPA / 10', 'B.TECH · COMPUTER SCIENCE', V),
     ('crown', '1508', 'LeetCode Rating', 'MAXIMUM CONTEST RATING', G),
 ]
@@ -627,9 +627,9 @@ def terminal():
 # ── 7. TECH STACK MARQUEE ─────────────────────────────────────────────────────
 STACK = [
     ('FRONTEND', C, ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Redux Toolkit', 'React Router', 'Tailwind CSS', 'React Native', 'Expo']),
-    ('BACKEND · DATA', V, ['Node.js', 'Express', 'Spring Boot', 'FastAPI', 'REST APIs', 'WebSockets', 'JWT', 'OAuth 2.0', 'Java', 'Python', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Cassandra', 'Hive', 'HBase']),
+    ('BACKEND · DATA SCIENCE', V, ['Node.js', 'Express', 'Spring Boot', 'FastAPI', 'REST APIs', 'WebSockets', 'JWT', 'OAuth 2.0', 'Java', 'Python', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Cassandra', 'Hive', 'HBase']),
     ('CLOUD · DEVOPS', M, ['Docker', 'Kubernetes', 'GitHub Actions', 'AWS EC2', 'AWS S3', 'Linux', 'Vercel', 'Prometheus', 'Grafana', 'Loki']),
-    ('DATA · ML', G, ['NumPy', 'Pandas', 'Seaborn', 'Scikit-learn', 'PyTorch', 'TensorFlow', 'Power BI', 'Excel', 'XGBoost', 'Data Science', 'Machine Learning']),
+    ('DATA SCIENCE · ML', G, ['NumPy', 'Pandas', 'Seaborn', 'Scikit-learn', 'PyTorch', 'TensorFlow', 'Power BI', 'Excel', 'XGBoost', 'Data Science', 'Machine Learning']),
     ('CORE CS', A, ['DSA', 'OOP', 'DBMS', 'Operating Systems', 'Networks', 'System Design', 'Git', 'GitHub', 'Postman', 'Axios', 'Monaco Editor']),
 ]
 
