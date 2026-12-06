@@ -14,6 +14,8 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
@@ -24,7 +26,7 @@ jobs:
       - name: Keep snake inside the visible frame
         shell: bash
         run: |
-          python -c "from pathlib import Path; [p.write_text(p.read_text().replace('viewBox=\"-16 -32 880 192\"','viewBox=\"0 0 840 120\"').replace('width=\"880\" height=\"192\"','width=\"840\" height=\"120\"')) for p in Path('dist').glob('*.svg')]"
+          python tools/normalize-snake.py
       - name: Publish generated files to output branch
         uses: peaceiris/actions-gh-pages@v4
         with:
