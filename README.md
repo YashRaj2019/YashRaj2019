@@ -38,7 +38,7 @@
 
 <img width="100%" src="./assets/header-04.svg?v=yash2" alt="04 - Tech stack"/>
 
-<img width="100%" src="./assets/stack.svg?v=yash2" alt="Yash Raj technology stack: React, Node, Spring Boot, Java, Python, databases, cloud, DevOps, data and machine learning"/>
+<img width="100%" src="./assets/stack.svg?v=yash5" alt="Yash Raj technology stack: React, Node, Spring Boot, Java, Python, databases, cloud, DevOps, data and machine learning"/>
 
 <div align="center">
 <br/>
