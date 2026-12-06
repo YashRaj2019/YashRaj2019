@@ -247,7 +247,7 @@ def hero():
         f'<text x="600" y="{TY + k * LH}" text-anchor="middle" class="s" font-size="27" letter-spacing="1" fill="{TXT}">{esc(t)}</text>'
         for k, t in enumerate(roles + roles[:1]))
 
-    chips_src = [('JAVA', M), ('REACT', C), ('SPRING BOOT', V), ('PYTHON', C), ('MACHINE LEARNING', V), ('DATA', G), ('DSA', A)]
+    chips_src = [('JAVA', M), ('REACT', C), ('SPRING BOOT', V), ('PYTHON', C), ('MACHINE LEARNING', V), ('DATA SCIENCE', G), ('DSA', A)]
     cw = [measure(t, 'm7', 12, 2) + 50 for t, _ in chips_src]
     gap = 12
     if sum(cw) + gap * (len(cw) - 1) > 1120:
@@ -296,7 +296,7 @@ def hero():
 <path d="M230 {TY - 10}H320M880 {TY - 10}H970" stroke="url(#beam)" stroke-width="1.5"/>
 <g clip-path="url(#tickClip)"><g class="tick">{ticker}</g></g>
 {chips}
-<text x="40" y="{H - 36}" class="m" font-size="11" letter-spacing="3" fill="{MUT}">// BUILD · SECURE · AUTOMATE · TEACH</text>
+<text x="40" y="{H - 36}" class="m" font-size="11" letter-spacing="3" fill="{MUT}">// BUILD · SECURE · AUTOMATE · LEARN</text>
 <text x="{W - 40}" y="{H - 36}" text-anchor="end" class="m" font-size="11" letter-spacing="3" fill="{MUT}">{STREAK} DAYS · 0 SKIPS</text>
 <rect width="{W}" height="{H}" filter="url(#grain)"/>
 </g>
@@ -627,7 +627,7 @@ def terminal():
 # ── 7. TECH STACK MARQUEE ─────────────────────────────────────────────────────
 STACK = [
     ('FRONTEND', C, ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Redux Toolkit', 'React Router', 'Tailwind CSS', 'React Native', 'Expo']),
-    ('BACKEND · DATA SCIENCE', V, ['Node.js', 'Express', 'Spring Boot', 'FastAPI', 'REST APIs', 'WebSockets', 'JWT', 'OAuth 2.0', 'Java', 'Python', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Cassandra', 'Hive', 'HBase']),
+    ('BACKEND', V, ['Node.js', 'Express', 'Spring Boot', 'FastAPI', 'REST APIs', 'WebSockets', 'JWT', 'OAuth 2.0', 'Java', 'Python', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Cassandra', 'Hive', 'HBase']),
     ('CLOUD · DEVOPS', M, ['Docker', 'Kubernetes', 'GitHub Actions', 'AWS EC2', 'AWS S3', 'Linux', 'Vercel', 'Prometheus', 'Grafana', 'Loki']),
     ('DATA SCIENCE · ML', G, ['NumPy', 'Pandas', 'Seaborn', 'Scikit-learn', 'PyTorch', 'TensorFlow', 'Power BI', 'Excel', 'XGBoost', 'Data Science', 'Machine Learning']),
     ('CORE CS', A, ['DSA', 'OOP', 'DBMS', 'Operating Systems', 'Networks', 'System Design', 'Git', 'GitHub', 'Postman', 'Axios', 'Monaco Editor']),
