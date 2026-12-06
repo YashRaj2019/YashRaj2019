@@ -176,7 +176,7 @@ def hero():
     random.seed(7)
     roles = ['Full Stack Developer', 'MERN Stack Developer', 'Java & Spring Boot Developer',
              'Data Science & ML Enthusiast', 'AI Application Developer',
-             f'Problem Solver · {STREAK} DSA Problems']
+             'Problem Solver · Building Every Day']
     LH, TY = 46, 360
     n = len(roles)
     seg = 100 / n
@@ -387,7 +387,7 @@ def identity():
 # ── 4. STATS ──────────────────────────────────────────────────────────────────
 STATS = [
     ('flame', '700+', 'DSA Problems', 'LEETCODE · GFG · CODOLIO', A),
-    ('play', '6+', 'Featured Builds', 'FULL STACK · AI · DATA SCIENCE', C),
+    ('play', '10+', 'Featured Builds', 'FULL STACK · AI · DATA SCIENCE', C),
     ('layers', '7.74', 'CGPA / 10', 'B.TECH · COMPUTER SCIENCE', V),
     ('crown', '1508', 'LeetCode Rating', 'MAXIMUM CONTEST RATING', G),
 ]

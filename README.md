@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg?v=yash5" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
+<img width="100%" src="./assets/hero.svg?v=yash6" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
 
 <table width="100%"><tr>
 <td width="25%"><a href="https://github.com/YashRaj2019"><img width="100%" src="./assets/btn-youtube.svg?v=yash5" alt="GitHub - YashRaj2019"/></a></td>
@@ -26,7 +26,7 @@
 
 <img width="100%" src="./assets/header-02.svg?v=yash2" alt="02 - By the numbers"/>
 
-<img width="100%" src="./assets/stats.svg?v=yash2" alt="700 plus DSA problems, featured builds, CGPA 7.74, and LeetCode rating 1508"/>
+<img width="100%" src="./assets/stats.svg?v=yash6" alt="10 plus featured builds, DSA problems, CGPA 7.74, and LeetCode rating 1508"/>
 
 <br/>
 
