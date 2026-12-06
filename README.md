@@ -4,14 +4,10 @@
 
 <img width="100%" src="./assets/hero.svg?v=yash2" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
 
-<br/>
-
 <a href="https://github.com/YashRaj2019"><img width="24.5%" src="./assets/btn-youtube.svg?v=yash2" alt="GitHub - YashRaj2019"/></a>
 <a href="https://yashraj.cv/"><img width="24.5%" src="./assets/btn-website.svg?v=yash2" alt="Portfolio - yashraj.cv"/></a>
 <a href="https://www.linkedin.com/in/yashraj99/"><img width="24.5%" src="./assets/btn-linkedin.svg?v=yash2" alt="LinkedIn - Yash Raj"/></a>
 <a href="mailto:yashraj2659@gmail.com"><img width="24.5%" src="./assets/btn-email.svg?v=yash2" alt="Email - Yash Raj"/></a>
-
-<br/>
 
 <a href="https://github.com/YashRaj2019?tab=followers"><img src="https://img.shields.io/github/followers/YashRaj2019?style=for-the-badge&logo=github&logoColor=white&color=8b3dff&labelColor=0a0614&label=FOLLOWERS" alt="GitHub followers"/></a>
 <img src="https://komarev.com/ghpvc/?username=YashRaj2019&style=for-the-badge&color=ff3df2&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -62,7 +58,7 @@
 </picture>
 </div>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/header-06.svg?v=yash2" alt="06 - Let's build"/>
 
