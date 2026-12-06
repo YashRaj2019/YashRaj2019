@@ -14,8 +14,6 @@
 
 </div>
 
-<br/>
-
 <img width="100%" src="./assets/header-01.svg?v=yash2" alt="01 - Identity"/>
 
 <img width="100%" src="./assets/identity.svg?v=yash2" alt="Yash Raj - Full Stack Developer, B.Tech Computer Science and Engineering student, AI/ML enthusiast and problem solver"/>
@@ -52,9 +50,9 @@
 <div align="center">
 <br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake-dark.svg?v=yash2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake.svg?v=yash2"/>
-  <img width="100%" src="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake-dark.svg?v=yash2" alt="Snake eating Yash Raj's GitHub contribution grid"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake-dark.svg?v=yash3"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake.svg?v=yash3"/>
+  <img width="100%" src="https://raw.githubusercontent.com/YashRaj2019/YashRaj2019/output/github-contribution-grid-snake-dark.svg?v=yash3" alt="Snake eating Yash Raj's GitHub contribution grid"/>
 </picture>
 </div>
 
