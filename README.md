@@ -5,10 +5,10 @@
 <img width="100%" src="./assets/hero.svg?v=yash6" alt="Yash Raj - Full Stack Developer, Data and AI/ML enthusiast"/>
 
 <table width="100%"><tr>
-<td width="25%"><a href="https://github.com/YashRaj2019"><img width="100%" src="./assets/btn-youtube.svg?v=yash6" alt="GitHub - YashRaj2019"/></a></td>
-<td width="25%"><a href="https://yashraj.cv/"><img width="100%" src="./assets/btn-website.svg?v=yash5" alt="Portfolio - yashraj.cv"/></a></td>
-<td width="25%"><a href="https://www.linkedin.com/in/yashraj99/"><img width="100%" src="./assets/btn-linkedin.svg?v=yash5" alt="LinkedIn - Yash Raj"/></a></td>
-<td width="25%"><a href="mailto:yashraj2659@gmail.com"><img width="100%" src="./assets/btn-email.svg?v=yash5" alt="Email - Yash Raj"/></a></td>
+<td width="25%"><a href="https://github.com/YashRaj2019" target="_blank" rel="noopener noreferrer"><img width="100%" src="./assets/btn-youtube.svg?v=yash6" alt="GitHub - YashRaj2019"/></a></td>
+<td width="25%"><a href="https://yashraj.cv/" target="_blank" rel="noopener noreferrer"><img width="100%" src="./assets/btn-website.svg?v=yash5" alt="Portfolio - yashraj.cv"/></a></td>
+<td width="25%"><a href="https://www.linkedin.com/in/yashraj99/" target="_blank" rel="noopener noreferrer"><img width="100%" src="./assets/btn-linkedin.svg?v=yash5" alt="LinkedIn - Yash Raj"/></a></td>
+<td width="25%"><a href="mailto:yashraj2659@gmail.com" target="_blank" rel="noopener noreferrer"><img width="100%" src="./assets/btn-email.svg?v=yash5" alt="Email - Yash Raj"/></a></td>
 </tr></table>
 
 <a href="https://github.com/YashRaj2019?tab=followers"><img src="https://img.shields.io/github/followers/YashRaj2019?style=for-the-badge&logo=github&logoColor=white&color=8b3dff&labelColor=0a0614&label=FOLLOWERS" alt="GitHub followers"/></a>
@@ -69,7 +69,7 @@
 <br/>
 
 **Have an idea worth building?** Let’s turn it into a useful, scalable product.<br/>
-**[yashraj2659@gmail.com](mailto:yashraj2659@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/yashraj99/)** &nbsp;·&nbsp; **[yashraj.cv](https://yashraj.cv/)**
+<a href="mailto:yashraj2659@gmail.com" target="_blank" rel="noopener noreferrer"><strong>yashraj2659@gmail.com</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yashraj99/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://yashraj.cv/" target="_blank" rel="noopener noreferrer"><strong>yashraj.cv</strong></a>
 
 <br/>
 
