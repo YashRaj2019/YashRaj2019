@@ -752,7 +752,7 @@ def footer():
 <g transform="translate(600 62)">{hexmark(0, 0, 22)}</g>
 <text x="600" y="164" text-anchor="middle" class="d" font-size="{s1:.1f}" font-weight="800" fill="url(#ink)">{esc(line1)}</text>
 <text x="600" y="204" text-anchor="middle" class="s" font-size="20" fill="{MUT}">One mission — turn complex ideas into useful software.</text>
-<text x="600" y="242" text-anchor="middle" class="m" font-size="12" font-weight="700" letter-spacing="3.5" fill="{C}">— YASH RAJ · FULL STACK DEVELOPER · DATA &amp; AI/ML</text>
+<text x="600" y="242" text-anchor="middle" class="m" font-size="12" font-weight="700" letter-spacing="3.5" fill="{C}">— YASH RAJ · FULL STACK DEVELOPER · DATA SCIENCE &amp; AI/ML</text>
 <text x="600" y="{H - 22}" text-anchor="middle" class="m" font-size="10" letter-spacing="3" fill="{MUT}">© YASH RAJ — BUILDING FROM INDIA</text>
 <rect width="{W}" height="{H}" filter="url(#grain)"/></g>
 {card(0, 0, W, H, 28, 1, 12, fill='none')}'''

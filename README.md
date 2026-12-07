@@ -73,6 +73,6 @@
 
 <br/>
 
-<img width="100%" src="./assets/footer.svg?v=yash2" alt="700 plus problems. Always learning. - Yash Raj"/>
+<img width="100%" src="./assets/footer.svg?v=yash6" alt="700 plus problems. Always learning. - Yash Raj"/>
 
 </div>
